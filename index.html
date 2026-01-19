@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>What to Watch Tonight</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    button {
+      background-color: #e50914;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎬 What to Watch Tonight</h1>
+
+  <p id="movie" style="font-size: 22px;">
+    اضغطي الزر ويطلع لك فيلم
+  </p>
+
+  <button onclick="pickMovie()">اختار لي فيلم</button>
+
+  <script>
+    function pickMovie() {
+      const movies = [
+        "Inception",
+        "Titanic",
+        "Interstellar",
+        "The Dark Knight",
+        "Parasite",
+        "Forrest Gump"
+      ];
+
+      const randomIndex = Math.floor(Math.random() * movies.length);
+      document.getElementById("movie").innerText = movies[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
